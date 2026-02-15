@@ -1,4 +1,4 @@
-type ExperimentStatus = "draft" | "running" | "paused";
+type ExperimentStatus = "draft" | "running" | "paused" | "archived";
 
 type Experiment = {
     id: string;
@@ -11,6 +11,7 @@ const mockExperiments: Experiment[] = [
     { id: "exp_001", name: "Homepage hero CTA", status: "draft", updatedAt: "2026-02-15T10:00:00Z" },
     { id: "exp_002", name: "Pricing page FAQ placement", status: "running", updatedAt: "2026-02-14T16:30:00Z" },
     { id: "exp_003", name: "Checkout trust badges", status: "paused", updatedAt: "2026-02-10T09:15:00Z" },
+    { id: "exp_004", name: "Reorder tiles on product page", status: "archived", updatedAt: "2026-03-10T05:30:00Z" },
 ];
 
 export default function ExperimentsPage() {
