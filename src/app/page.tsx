@@ -9,6 +9,7 @@ export default function HomePage() {
       <p style={{ marginTop: 12 }}>
         <Link href="/experiments">Go to experiments →</Link>
       </p>
+      <p style={{ marginTop: 12 }}>Build: demo</p>
     </main>
   );
 }
